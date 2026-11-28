@@ -10,11 +10,13 @@ title: "Research"
 “Household Expenditure Commitments and Income Shocks”
 </div>
 
+{% comment %}
 <p align="justify">
 <sub>
 <b>Presented at:</b> EUI May Forum (2025); PSID Annual Users Conference (2025); Royal Econometric Society (RES) (2026); Napoli PhD Workshop (2026); 3rd Tor Vergata PhD Conference (2026) *
 </sub>
 </p>
+{% endcomment %}
 
 <div class="paper-title">
   <span class="paper-title-text">
