@@ -13,7 +13,7 @@ title: "Ludovic Roussel"
         My research interests are in applied macroeconomics, consumption economics, and household finance. My work combines microdata, econometric methods, and structural models to study household behavior and the effects of economic shocks.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{{ site.baseurl }}/assets/CV_Roussel_Ludovic.pdf" target="_blank" rel="noopener">Curriculum Vitae</a>
+        <a class="btn btn-primary" href="{{ site.baseurl }}/assets/CV_Roussel.pdf" target="_blank" rel="noopener">Curriculum Vitae</a>
       </div>
     </div>
 
